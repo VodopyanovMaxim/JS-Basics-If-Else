@@ -21,10 +21,10 @@ while (true) {
 
 let total = price * quantity;
 const totalWithoutDiscount = total;
-if (total > 500 && total < 800) {
+if (total >= 500 && total < 800) {
   total = total * (1 - 0.03);
   alert("3% discount was used");
-} else if (total > 800) {
+} else if (total >= 800) {
   total = total * (1 - 0.05);
   alert("5% discount was used");
 } else {
