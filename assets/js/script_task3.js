@@ -79,4 +79,4 @@ alert(`
     Кількість: ${quantity}\n
     Ціна за одиницю: ${drinkPrice}\n
     До сплати: ${total}
-    `);
+`);
